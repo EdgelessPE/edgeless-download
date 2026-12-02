@@ -302,20 +302,23 @@ src/
 ## 8. 构建与部署
 
 ### 开发环境
+
+环境配置见 [README](README.md#开发环境)。
+
 ```bash
-npm install
-npm run dev
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
 ### 生产构建
 ```bash
-npm run build
+pnpm build
 # 输出到 dist/ 目录
 ```
 
 ### 代码规范检查
 ```bash
-npm run lint
+pnpm lint
 ```
 
 ---

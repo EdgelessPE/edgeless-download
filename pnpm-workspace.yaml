@@ -1,0 +1,4 @@
+allowBuilds:
+  esbuild: true
+  # The project's prepare script installs the Git hooks.
+  simple-git-hooks: false

@@ -1,5 +1,16 @@
 # React + TypeScript + Vite
 
+## 开发环境
+
+项目使用 Node.js 24.23.0 和 pnpm 11.29.0。通过 nvm 和 Corepack 按仓库配置选择版本并安装依赖。
+
+```bash
+nvm install
+nvm use
+corepack enable pnpm
+pnpm install --frozen-lockfile
+```
+
 ## 下载站访问性能
 
 - 演示图使用 808px / 1616px 的 WebP，通过 `picture`、`srcset` 和 `sizes` 适配屏幕；保留 JPEG 回退。更换图片时需同步更新这三个资源。
@@ -8,7 +19,7 @@
 - 服务端/CDN 建议启用 Brotli 或 gzip 压缩 HTML、JS、CSS；构建日志中的 gzip 大小用于对比，不代表服务器已开启压缩。
 - 下载后提示抽屉在首次下载时加载；接口使用原生 Fetch API，超时为 5 秒。
 
-使用 `pnpm install --frozen-lockfile` 安装依赖，`pnpm build` 构建，`pnpm preview` 验证生产产物。线上性能还需在部署后检查响应头、接口延迟与 LCP/CLS 指标。
+使用 `pnpm build` 构建，`pnpm preview` 验证生产产物。线上性能还需在部署后检查响应头、接口延迟与 LCP/CLS 指标。
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
